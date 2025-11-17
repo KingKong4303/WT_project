@@ -1,0 +1,198 @@
+body {
+  background: linear-gradient(120deg, #f9f9f9, #c6f6ff);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  color: #0077cc;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.stock-info {
+  margin-top: 2rem;
+  padding: 2rem 1.5rem;
+  background: #f7fbff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+  text-align: center;
+}
+
+.stock-info h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.stock-info p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+select {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  width: 100%;
+  font-size: 1.1rem;
+  background: #f7fbff;
+}
+
+input[type="number"] {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  width: 100%;
+  font-size: 1.1rem;
+  background: #f7fbff;
+}
+
+button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 14px 0;
+  width: 100%;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px #0001;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+.login-container {
+  max-width: 400px;
+  min-width: 300px;
+  margin: 120px auto;
+  padding: 2.5rem 2rem;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container h2 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: #0077cc;
+}
+
+.login-container input {
+  width: 100%;
+  margin-bottom: 1.2rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  background: #f7fbff;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 1rem;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.login-container button:hover {
+  background: #1769aa;
+}
+
+.login-error {
+  color: #e53935;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* Buy mode radio buttons */
+.buy-mode {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 30px 0 10px 0;
+}
+
+.buy-mode label {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Portfolio table */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 20px 0;
+  background: #f7fbff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px #0001;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 14px;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+th {
+  background: #e3f2fd;
+  font-size: 1.2rem;
+}
+
+/* Portfolio totals and chart alignment */
+.portfolio-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 30px 0 10px 0;
+}
+
+.portfolio-summary>div {
+  flex: 1;
+  min-width: 260px;
+}
+
+.portfolio-summary h2 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.portfolio-summary p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
